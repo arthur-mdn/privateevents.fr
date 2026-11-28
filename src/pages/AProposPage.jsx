@@ -4,8 +4,8 @@ import { PageHero } from '../components/shared/PageHero.jsx';
 import { SiteFooter } from '../components/SiteFooter.jsx';
 import { SiteHeader } from '../components/SiteHeader.jsx';
 import {
-  aProposClubPartner,
   aProposCta,
+  aProposFeaturedPartners,
   aProposHero,
   aProposMethod,
   aProposPartners,
@@ -112,35 +112,35 @@ export function AProposPage() {
           </ul>
         </section>
 
-        <section className="section section--about-aside" aria-labelledby="apropos-club-title">
+        <section className="section section--about-aside" aria-label="Partenaires et profils en ligne">
           <div className="about-aside">
-            <div className="about-aside__block">
-              <p className="about-aside__eyebrow">{aProposClubPartner.eyebrow}</p>
-              <a
-                className="about-aside__partner"
-                href={aProposClubPartner.href}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {aProposClubPartner.logo ? (
-                  <img
-                    className="about-aside__logo"
-                    src={aProposClubPartner.logo}
-                    alt={aProposClubPartner.logoAlt || aProposClubPartner.name}
-                    width={72}
-                    height={72}
-                    loading="lazy"
-                    decoding="async"
-                  />
-                ) : null}
-                <span className="about-aside__partner-copy">
-                  <span id="apropos-club-title" className="about-aside__title">
-                    {aProposClubPartner.name}
-                  </span>
-                  <span className="about-aside__text">{aProposClubPartner.description}</span>
-                </span>
-              </a>
-            </div>
+            <ul className="about-aside__partners">
+              {aProposFeaturedPartners.map((partner) => (
+                <li key={partner.name}>
+                  <p className="about-aside__eyebrow">{partner.eyebrow}</p>
+                  <a
+                    className="about-aside__partner"
+                    href={partner.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      className="about-aside__logo"
+                      src={partner.logo}
+                      alt=""
+                      width={72}
+                      height={72}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span className="about-aside__partner-copy">
+                      <span className="about-aside__title">{partner.name}</span>
+                      <span className="about-aside__text">{partner.description}</span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
 
             <div className="about-aside__block about-aside__block--presence">
               <p className="about-aside__eyebrow">{aProposPresence.label}</p>

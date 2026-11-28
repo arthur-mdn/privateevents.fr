@@ -77,14 +77,22 @@ export const aProposPartners = {
   ],
 };
 
-export const aProposClubPartner = {
-  eyebrow: 'Partenaire',
-  name: 'XV du Centurion',
-  description: 'Club de rugby loisir à Pernes-les-Fontaines.',
-  href: 'https://www.xvducenturion.club',
-  logo: '/elements/others/xv-du-centurion.webp',
-  logoAlt: 'Logo XV du Centurion, club de rugby loisir à Pernes-les-Fontaines',
-};
+export const aProposFeaturedPartners = [
+  {
+    eyebrow: 'Partenaire',
+    name: 'XV du Centurion',
+    description: 'Club de rugby loisir à Pernes-les-Fontaines.',
+    href: 'https://www.xvducenturion.club',
+    logo: '/elements/others/xv-du-centurion.webp',
+  },
+  {
+    eyebrow: 'Partenaire officiel',
+    name: 'BlindSet Studio',
+    description: 'Application macOS pour préparer et animer des blind tests musicaux.',
+    href: 'https://blindset.fr/',
+    logo: '/elements/others/blindset-studio.webp',
+  },
+];
 
 export const aProposPresence = {
   label: 'Aussi visible sur',
