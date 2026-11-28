@@ -1,5 +1,15 @@
 const testimonialsUnsorted = [
   {
+    id: '2026-11-07-1000-colonnes',
+    quote:
+      "Merci mika pour la soirée blintest au 1000 colonnes de Draguignan,je n'ai eu que des compliments de mes clients!!!! On remets ça très bientôt avec grand plaisir ..... Bon vents et à très bientôt !!!!!!!",
+    author: 'Gérant de la brasserie Les 1000 Colonnes',
+    context: 'Entreprise - Blind test à Draguignan',
+    dateISO: '2026-11-07',
+    source: 'Message reçu après l’événement',
+    realisationId: 'blind-test-1000-colonnes-draguignan-2026',
+  },
+  {
     id: '2026-10-31-faustine',
     quote:
       "Nous avons fait appel à DJ Mika pour l'anniversaire de notre fille at nous ne pouvons que le recommander !\nUne prestation vraiment au top du début à la fin. DJ Mika a su être à l'ecoute, s'adapter parfaitement à nos envies et à celles de nos invités. Tout le monde a passé un excellent noment, et l'ambiance étais au rendez-vous jusqu'au bout !\nAu-dela de son professionnalisme, nous avons particulièrement apprécie sa gentillesse, sa disponiblité et son implication.\nUn grand merci à lui d'avoir contribué à rendre cette soirée encore plus belle et mémorable pour notre fille et pour nous tous.\nNous le recommandons les yeux fermés ! Encore merci DJ Mika !\nN'hésitez pas !",

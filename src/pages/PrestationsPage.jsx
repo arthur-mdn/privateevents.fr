@@ -157,7 +157,21 @@ function CardsSection({ section }) {
             <MediaThumb image={card.image} className="prestation-card__img" />
             <div className="prestation-card__body">
               <h3 className="prestation-card__title">{card.title}</h3>
-              <p>{card.text}</p>
+              <p>
+                {card.text}
+                {card.quizSoftware ? (
+                  <>
+                    {' '}Quiz préparés avec le logiciel{' '}
+                    <a
+                      href={card.quizSoftware.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {card.quizSoftware.name}
+                    </a>.
+                  </>
+                ) : null}
+              </p>
             </div>
           </li>
         ))}

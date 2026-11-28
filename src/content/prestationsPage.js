@@ -167,6 +167,10 @@ export const prestationsSections = [
       {
         title: 'Quiz & blind test',
         text: 'Quiz musical et blind test animé devant le public, avec questions adaptées à vos invités, pour un moment collectif en début ou milieu de soirée.',
+        quizSoftware: {
+          name: 'BlindSet Studio',
+          href: 'https://blindset.fr/',
+        },
         image: {
           src: '/elements/photos/prestations/quiz-musical-large-avec-public.webp',
           alt: 'Quiz musical et blind test animé devant le public lors d’une soirée Private Events',

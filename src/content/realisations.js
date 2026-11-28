@@ -3,6 +3,22 @@ import { testimonials } from './testimonials.js';
 
 const realisationProjectsUnsorted = [
   {
+    id: 'blind-test-1000-colonnes-draguignan-2026',
+    title: 'Blind test à la brasserie Les 1000 Colonnes',
+    type: 'Entreprise',
+    location: 'Draguignan, Var',
+    date: '2026-11-07',
+    dateLabel: '7 novembre 2026',
+    brief: 'Animation d’un blind test musical pour les clients de la brasserie.',
+    quizSoftware: {
+      name: 'BlindSet Studio',
+      href: 'https://blindset.fr/',
+    },
+    prestations: ['Blind test'],
+    imageIds: ['blind-test-1000-colonnes-draguignan'],
+    testimonialId: '2026-11-07-1000-colonnes',
+  },
+  {
     id: 'anniversaire-20-faustine-saint-pantaleon-2026',
     title: 'Anniversaire 20 ans Faustine',
     type: 'Anniversaire',

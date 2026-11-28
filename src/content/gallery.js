@@ -1,6 +1,15 @@
 /** @type {GalleryItem[]} */
 export const galleryItems = [
   {
+    id: 'blind-test-1000-colonnes-draguignan',
+    src: '/elements/gallery/blind-test-1000-colonnes-draguignan.webp',
+    alt: 'Écran d’accueil du blind test et régie DJ à la brasserie Les 1000 Colonnes, à Draguignan',
+    caption: 'Blind test aux 1000 Colonnes - Draguignan',
+    orientation: 'landscape',
+    width: 1600,
+    height: 1200,
+  },
+  {
     id: 'anniversaire-20-ans-faustine-saint-pantaleon',
     src: '/elements/gallery/anniversaire-20-ans-faustine-saint-pantaleon.webp',
     alt: 'Animation DJ pour l’anniversaire 20 ans de Faustine à Saint-Pantaléon',

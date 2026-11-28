@@ -127,7 +127,21 @@ export function RealisationsPage() {
                       {project.guests ? (
                         <p className="project-card__guests">{project.guests}</p>
                       ) : null}
-                      <p className="project-card__brief">{project.brief}</p>
+                      <p className="project-card__brief">
+                        {project.brief}
+                        {project.quizSoftware ? (
+                          <>
+                            {' '}Quiz créé avec le logiciel{' '}
+                            <a
+                              href={project.quizSoftware.href}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              {project.quizSoftware.name}
+                            </a>.
+                          </>
+                        ) : null}
+                      </p>
                       {project.highlight ? (
                         <p className="project-card__highlight">{project.highlight}</p>
                       ) : null}

@@ -162,7 +162,7 @@ export function TestimonialsCarousel() {
                     aria-label={`Avis : ${t.context}`}
                   >
                     <article className="testimonial-card">
-                      <StarRating value={t.rating} />
+                      {t.rating != null ? <StarRating value={t.rating} /> : null}
                       <blockquote className="testimonial-card__quote" cite="https://privateevents.fr">
                         <p>«&nbsp;{t.quote}&nbsp;»</p>
                       </blockquote>
